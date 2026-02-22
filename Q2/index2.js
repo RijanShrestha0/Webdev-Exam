@@ -23,3 +23,5 @@ function pyramid(rows) {
         console.log(pattern);
     }
 }
+
+pyramid(5);
