@@ -1,0 +1,14 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #000000;
+    color: #ffffff;
+}
+
+h2 {
+    color: #ff6347;
+}
+
+#loading-msg {
+    font-size: 18px;
+}
